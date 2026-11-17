@@ -10,7 +10,7 @@ Based in **Texas, USA** · 🌐 **Portfolio: [sunilsai114.github.io](https://sun
 
 ### 🔨 What I'm Building Now
 
-> 🚜 **Autonomous Systems @ Caterpillar** *(starting Oct 2026)*: Building autonomous systems for Caterpillar products and implementing AI initiatives, working across robotics, simulation, automation and software teams, and acting as the bridge between hardware and software.
+> 🚜 **Autonomous Systems @ Caterpillar** *(since Oct 2026)*: Building autonomous systems for Caterpillar products and implementing AI initiatives, working across robotics, simulation, automation and software teams, and acting as the bridge between hardware and software.
 >
 > 🚧 **FinSight AI**: Production-grade RAG platform for low-latency financial document intelligence with hybrid search and real-time streaming analysis.
 
@@ -42,6 +42,9 @@ Based in **Texas, USA** · 🌐 **Portfolio: [sunilsai114.github.io](https://sun
 
 **Mechanical & Hardware**
 `3DEXPERIENCE` `3DSwymer` `Mechanical Design` `Prototyping`
+
+**Autonomy & Robotics AI**
+`LiDAR` `Point Cloud Processing` `NVIDIA Isaac Sim`
 
 **Generative AI & LLM Engineering**
 `Large Language Models (LLMs)` `RAG` `Agentic AI` `Prompt / Context Engineering` `Model Context Protocol (MCP)` `Tool Calling` `Structured Outputs` `LLM Evaluation` `Hugging Face Transformers` `LangChain` `LangGraph` `LlamaIndex` `DSPy`
