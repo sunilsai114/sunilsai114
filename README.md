@@ -12,7 +12,7 @@ Based in **Texas, USA** · 🌐 **Portfolio: [sunilsai114.github.io](https://sun
 
 > 🚜 **Autonomous Systems @ Caterpillar** *(since Oct 2026)*: Building autonomous systems for Caterpillar products and implementing AI initiatives, working across robotics, simulation, automation and software teams, and acting as the bridge between hardware and software.
 >
-> 🚧 **FinSight AI**: Production-grade RAG platform for low-latency financial document intelligence with hybrid search and real-time streaming analysis.
+> 🚧 **FinSight AI** *(alpha, in development)*: RAG app for asking questions about financial documents, with keyword-based retrieval and streamed answers.
 
 ---
 
@@ -31,10 +31,10 @@ Based in **Texas, USA** · 🌐 **Portfolio: [sunilsai114.github.io](https://sun
 
 | Project | What it does | Stack | Signal |
 | :--- | :--- | :--- | :--- |
-| **[FinSight AI](#)** | RAG platform for financial intelligence (SEC filings, earnings reports) with hybrid search and streaming inference. | Python · Node.js · ChromaDB · Claude API · BM25 | Semantic chunking + reranking pipelines, Server-Sent Events (SSE) for low-latency inference, built-in eval pipelines. |
-| **[Acharya - AI Fitness Coach](#)** | Privacy-first, real-time fitness coaching platform featuring edge pose estimation and interactive voice guidance. | Python · TensorFlow.js MoveNet · Claude API · Web Speech API | 17-point real-time pose estimation, on-device CV processing, context-aware voice feedback. |
-| **[Enterprise Job Portal](https://github.com/sunilsai114/Enterprise-Job-Portal-System)** | Full-stack job platform with multi-role access control. | MERN Stack · JWT · RBAC | Server-side pagination + enterprise auth. |
-| **[CodeReview Tool](https://github.com/sunilsai114/CodeReview)** | Real-time collaborative code review with diff visualization. | React 18 · Socket.IO · Material UI | WebSocket architecture + custom diff engine. |
+| **FinSight AI** *(private)* | Question answering over financial documents, with keyword-based retrieval and streamed answers. | React · Node.js · PostgreSQL · xAI Grok API | Fixed-size chunking with overlap, BM25 + term-frequency similarity scoring, Server-Sent Events (SSE). |
+| **Acharya - AI Fitness Coach** *(private)* | Real-time fitness coaching with in-browser pose estimation and voice guidance. | React · TensorFlow.js MoveNet · Groq API (Llama 3.1) · Web Speech API | 17-point pose estimation, on-device video processing, voice feedback. |
+| **Enterprise Job Portal** *(private)* | Full-stack job platform with multi-role access control. | MERN Stack · JWT · RBAC | Server-side pagination + enterprise auth. |
+| **CodeReview Tool** *(private)* | Team project: real-time collaborative code review with diff visualization. | React 18 · Socket.IO · Material UI | WebSocket architecture + diff viewer. |
 
 ---
 
